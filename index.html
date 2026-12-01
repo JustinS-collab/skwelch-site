@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skwelch: the equaliser for electronic music</title>
+<meta name="description" content="Skwelch shapes the sound for the style of electronic music you’re playing, matched to your headphones, speaker or car. For Android.">
+<meta name="theme-color" content="#140e0b">
+<link rel="canonical" href="https://skwelch.app/">
+<link rel="icon" href="/assets/citrus.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Skwelch: the equaliser for electronic music">
+<meta property="og:description" content="Skwelch shapes the sound for the style of electronic music you’re playing, matched to your headphones, speaker or car. For Android.">
+<meta property="og:url" content="https://skwelch.app/">
+<meta property="og:image" content="https://skwelch.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/unbounded-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a href="/" aria-label="Skwelch home"><svg class="wordmark" viewBox="0 0 430 102" role="img" aria-label="skwelch">
+  <g fill="none" stroke="currentColor" stroke-width="15">
+    <path d="M40,47.5 L18.75,47.5 A11.25,11.25 0 0 0 18.75,70 L21.25,70 A11.25,11.25 0 0 1 21.25,92.5 L0,92.5"/>
+    <path d="M224.5,70 L269.5,70 A22.5,22.5 0 1 0 262.91,85.91"/>
+    <path d="M353.91,54.09 A22.5,22.5 0 1 0 353.91,85.91"/>
+    <path d="M376,70 A22.5,22.5 0 0 1 421,70 L421,100"/>
+    <path class="wave" stroke-linejoin="round" d="M121.5,40 C121.5,72 129,92.5 141.5,92.5 C154,92.5 155.5,24 161.5,24 C167.5,24 169,92.5 181.5,92.5 C194,92.5 201.5,72 201.5,40"/>
+  </g>
+  <g fill="currentColor">
+    <rect x="48" y="2" width="15" height="98"/><path d="M60.8,84.8 L105.6,40 L84.39,40 L50.2,74.2 Z"/><path d="M67.33,61.61 L88.44,100 L105.56,100 L80.47,54.39 Z"/>
+    <rect x="285" y="2" width="15" height="98"/><rect x="368.5" y="2" width="15" height="98"/>
+  </g>
+</svg></a>
+    <p class="tagline">tuned to the drop.</p>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap hero">
+    <div class="hero-text">
+      <h1>The equaliser for electronic music</h1>
+      <p class="lede">Pick the style you’re listening to and Skwelch shapes the sound for it, from acid techno to liquid drum and bass, matched to your headphones, speaker or car.</p>
+      <p class="status">For Android. Coming soon to Google Play.</p>
+    </div>
+    <div class="slice-box">
+      <svg class="slice" id="slice" viewBox="-240 -240 480 480" role="img" aria-labelledby="slice-label">
+        <title id="slice-label">The Skwelch slice, showing the EQ shape of the selected style</title>
+        <g id="slice-g"><circle class="rind" r="190"/><path class="segs" id="segs" d="M6.9 -43.5L24.4 -154.0A155.9 155.9 0 0 1 91.7 -126.2L25.9 -35.6ZM35.6 -25.9L111.4 -80.9A137.7 137.7 0 0 1 136.0 -21.5L43.5 -6.9ZM43.5 6.9L105.7 16.7A107.0 107.0 0 0 1 86.6 62.9L35.6 25.9ZM25.9 35.6L74.2 102.1A126.2 126.2 0 0 1 19.7 124.7L6.9 43.5ZM-6.9 43.5L-22.9 144.5A146.3 146.3 0 0 1 -86.0 118.4L-25.9 35.6ZM-35.6 25.9L-123.3 89.5A152.4 152.4 0 0 1 -150.5 23.8L-43.5 6.9ZM-43.5 -6.9L-118.8 -18.8A120.3 120.3 0 0 1 -97.3 -70.7L-35.6 -25.9ZM-25.9 -35.6L-80.3 -110.5A136.6 136.6 0 0 1 -21.4 -134.9L-6.9 -43.5Z"/></g>
+      </svg>
+      <p class="slice-note">Each style has its own EQ, and the slice shows it: bass at the top, then clockwise to treble.</p>
+      <ul class="styles" aria-label="Styles">
+        <li><button type="button" data-i="0" aria-pressed="true">Acid techno</button></li>
+        <li><button type="button" data-i="1" aria-pressed="false">Psytrance</button></li>
+        <li><button type="button" data-i="2" aria-pressed="false">Liquid drum & bass</button></li>
+        <li><button type="button" data-i="3" aria-pressed="false">Hardstyle</button></li>
+        <li><button type="button" data-i="4" aria-pressed="false">Deep dubstep</button></li>
+        <li><button type="button" data-i="5" aria-pressed="false">Deep house</button></li>
+        <li><button type="button" data-i="6" aria-pressed="false">Uplifting trance</button></li>
+        <li><button type="button" data-i="7" aria-pressed="false">Peak-time techno</button></li>
+      </ul>
+      <div class="style-info" id="info" aria-live="polite">
+        <strong>Acid techno</strong><span class="bpm">130–145 BPM</span>
+        <p>Lifts the 303 squelch so the acid line cuts through, keeps the kick tight and pulls the mud out from under it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" aria-labelledby="what">
+    <div class="wrap">
+      <h2 id="what">What it does</h2>
+      <div class="grid">
+        <div>
+          <h3>Works with your music apps</h3>
+          <p>Spotify, YouTube Music, Samsung Music and Deezer tell Skwelch when they start playing, and it tunes them straight away. 32 electronic styles, plus simple presets for everything else.</p>
+        </div>
+        <div>
+          <h3>Knows your headphones</h3>
+          <p>Bluetooth headphones and buds say their name, and Skwelch recognises popular models such as Galaxy Buds, AirPods and Sony. Where it has lab measurements for your model, it corrects them first. Already have an AutoEQ curve? Use that instead.</p>
+        </div>
+        <div>
+          <h3>Switches on the drop</h3>
+          <p>Turn on Auto and Skwelch picks the preset for each track. It listens past the intro, then glides into the new preset on a drop. Next time that track plays, the right preset is on from the first second.</p>
+        </div>
+        <div>
+          <h3>Visuals that follow the beat</h3>
+          <p>Each scene gets its own world: a strobe grid for techno, the 303 itself for acid, a mandala for psy, a tunnel for drum and bass. Put it on a TV or projector for the party.</p>
+        </div>
+        <div>
+          <h3>A report for the night</h3>
+          <p>Start a night and Skwelch logs the tracks, your tempo and every drop, with how hard it hit. At the end you get a card to share.</p>
+        </div>
+        <div>
+          <h3>Stays on your phone</h3>
+          <p>No account, no ads and no tracking. Your settings and nights stay on your phone. Read the <a href="/privacy/">privacy policy</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Skwelch is made in Western Australia by Twenty Eight Apps.<br>© 2026 Twenty Eight Apps</p>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy policy</a>
+      <a href="mailto:support@twentyeightapps.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(() => {
+  const STYLES = [{"name": "Acid techno", "bpm": [130, 145], "text": "Lifts the 303 squelch so the acid line cuts through, keeps the kick tight and pulls the mud out from under it.", "lens": [0.955, 0.752, 0.411, 0.625, 0.848, 0.915, 0.559, 0.74]}, {"name": "Psytrance", "bpm": [140, 148], "text": "Separates the kick from the rolling triplet bass, cleans up 400 Hz and makes the squelchy FX sparkle.", "lens": [0.937, 0.932, 0.635, 0.464, 0.62, 0.667, 0.741, 0.892]}, {"name": "Liquid drum & bass", "bpm": [170, 176], "text": "Smooth, warm sub with vocals and keys a touch forward, sibilance eased and air on the rolling hats.", "lens": [0.941, 0.719, 0.596, 0.577, 0.671, 0.767, 0.668, 0.728]}, {"name": "Hardstyle", "bpm": [150, 160], "text": "Fat kick body, a lift for the reverse bass and the crunch where screeches live, with the fizz kept in check.", "lens": [1.027, 0.968, 0.593, 0.477, 0.683, 0.875, 0.707, 0.692]}, {"name": "Deep dubstep", "bpm": [138, 142], "text": "The classic sound-system weight: big 30–60 Hz sub, cleared low-mids and a darker top for space.", "lens": [1.06, 0.72, 0.5, 0.535, 0.669, 0.768, 0.679, 0.595]}, {"name": "Deep house", "bpm": [118, 124], "text": "Warm bass and keys, smooth mids and a softer top for long, easy listening.", "lens": [1.005, 0.843, 0.691, 0.729, 0.757, 0.641, 0.559, 0.579]}, {"name": "Uplifting trance", "bpm": [136, 140], "text": "Tight kick and rolling bass, mud scooped, supersaws and the reverb tails opened right up.", "lens": [0.939, 0.868, 0.528, 0.547, 0.655, 0.736, 0.837, 0.777]}, {"name": "Peak-time techno", "bpm": [128, 135], "text": "Weights the rumble under the kick, adds punch at 110 Hz and opens the hats for warehouse drive.", "lens": [1.005, 0.907, 0.597, 0.501, 0.629, 0.655, 0.672, 0.825]}];
+  const INNER = 44;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const segs = document.getElementById('segs');
+  const grp = document.getElementById('slice-g');
+  const info = document.getElementById('info');
+  const buttons = [...document.querySelectorAll('.styles button')];
+
+  // same geometry as the app icon: 8 segments, each reaching out to 70 + 90 × its length
+  function path(lens) {
+    let d = '';
+    lens.forEach((L, i) => {
+      const r = 70 + 90 * L;
+      if (r < INNER + 3) return;
+      const a0 = (i * 45 + 9) * Math.PI / 180, a1 = (i * 45 + 36) * Math.PI / 180;
+      const p = (rr, a) => `${(rr * Math.sin(a)).toFixed(1)} ${(-rr * Math.cos(a)).toFixed(1)}`;
+      d += `M${p(INNER, a0)}L${p(r, a0)}A${r.toFixed(1)} ${r.toFixed(1)} 0 0 1 ${p(r, a1)}L${p(INNER, a1)}Z`;
+    });
+    return d;
+  }
+  const easeOutBack = (t) => { const x = Math.min(1, Math.max(0, t)) - 1; return x * x * (2.7 * x + 1.7) + 1; };
+  const smooth = (t) => { const x = Math.min(1, Math.max(0, t)); return x * x * (3 - 2 * x); };
+
+  let cur = 0;
+  let lens = STYLES[0].lens.slice();
+  let squeezeAt = -10;
+  let start = null;
+
+  function pick(i) {
+    if (i === cur) return;
+    cur = i;
+    buttons.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+    const s = STYLES[i];
+    info.innerHTML = `<strong>${s.name}</strong><span class="bpm">${s.bpm[0]}–${s.bpm[1]} BPM</span><p>${s.text}</p>`;
+    squeezeAt = performance.now() / 1000;
+    if (still.matches) draw(STYLES[i].lens, 1, 1);
+  }
+  buttons.forEach((b) => b.addEventListener('click', () => pick(+b.dataset.i)));
+
+  function draw(l, sx, sy, rot = 0) {
+    segs.setAttribute('d', path(l));
+    grp.setAttribute('transform', `scale(${sx.toFixed(4)} ${sy.toFixed(4)}) rotate(${rot.toFixed(2)})`);
+  }
+
+  function frame(ms) {
+    const now = ms / 1000;
+    if (start === null) start = now;
+    const t = now - start;
+    const s = STYLES[cur];
+    // opening: the slice spins in and its segments pop out one by one, like the app
+    if (t < 1.0) {
+      const l = s.lens.map((L, i) => (INNER + (26 + 90 * L) * easeOutBack((t - 0.22 - i * 0.05) / 0.3) - 70) / 90);
+      const k = 0.35 + 0.65 * easeOutBack(t / 0.55);
+      draw(l, k, k, -200 * (1 - smooth(t / 0.75)));
+      requestAnimationFrame(frameLoop);
+      return;
+    }
+    // after that: ease to the style's shape, the bass segments kick at its tempo, and a squeeze on each new pick
+    const bpm = Math.sqrt(s.bpm[0] * s.bpm[1]);
+    const beat = ((t * bpm) / 60) % 1;
+    const kick = Math.exp(-beat * 7);
+    lens = lens.map((L, i) => L + (s.lens[i] - L) * 0.12);
+    const l = lens.map((L, i) => L + (i < 2 ? 0.07 * kick * (i === 0 ? 1 : 0.6) : 0.015 * Math.sin(t * 2 + i)));
+    const T = now - squeezeAt;
+    const sq = T >= 0 && T < 1.2 ? Math.exp(-T * 6) * Math.cos(T * 22) : 0;
+    const k = 1 + 0.02 * kick;
+    draw(l, k * (1 + 0.14 * sq), k * (1 - 0.14 * sq));
+    requestAnimationFrame(frameLoop);
+  }
+
+  // only animate while the slice is on screen
+  let running = false;
+  function frameLoop(ms) {
+    if (!visible) { running = false; return; }
+    frame(ms);
+  }
+  let visible = true;
+  if (still.matches) draw(lens, 1, 1);
+  else {
+    draw([0, 0, 0, 0, 0, 0, 0, 0], 0.35, 0.35, -200); // the opening starts from a small ring
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible && !running) { running = true; requestAnimationFrame(frameLoop); }
+    }).observe(document.getElementById('slice'));
+  }
+})();
+</script>
+</body>
+</html>
