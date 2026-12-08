@@ -1,6 +1,6 @@
 # skwelch.app
 
-The website for Skwelch, the equaliser for electronic music (Android), by Twenty Eight Apps.
+The website for Skwelch, the equaliser for electronic music (Android), by twentyeight apps.
 
 Plain HTML and CSS, published with GitHub Pages at https://skwelch.app. No build step, no cookies, no trackers, nothing loaded from other sites.
 
